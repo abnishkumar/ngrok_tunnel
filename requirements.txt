@@ -1,0 +1,4 @@
+flask
+flask-cors
+pyngrok
+python-dotenv # Python Dotenv
