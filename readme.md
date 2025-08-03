@@ -1,4 +1,4 @@
-🔗 Ngrok Tunnel Setup for Python Application
+# 🔗 Ngrok Tunnel Setup for Python Application
 
 This guide helps you set up a secure tunnel to your local Python application using Ngrok. Follow these simple steps to get your app live and accessible over the internet.
 
@@ -32,13 +32,17 @@ pip install -r requirements.txt
 # Run python application - python app.py
 
 🌐 Your Application is Live!
-After running your application, you’ll see output in the terminal or in your Ngrok dashboard like this:
 
-![alt text](image-4.png)
+- Ngrok dashboard like this:
+
+ ![alt text](image-1.png)
+
+- click on Endpoint and then click on "Visit Site" link
+ ![alt text](image-2.png)
 
 ✅ Application is Running
-If everything is set up correctly, you should see your application running:
-![alt text](image-3.png)
+ If everything is set up correctly, you should see your application running:
+ ![alt text](image-3.png)
 
 📄 Notes
 1. Make sure your .env file is not committed to version control.
